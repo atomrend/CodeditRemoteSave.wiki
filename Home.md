@@ -1,0 +1,1 @@
+CodeditRemoteSave was designed to work with the CodeEditor to allow it to save documents on a remote machine and then execute an action. I created this to work on documents using my laptop that pertain to daemon running on a remote server. Communication is encrypted between the CodeEditor and CodeditRemoteSave instance using AES.
